@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f1f0ec" />
+  <meta name="description" content="Alexis Louie De Leon — IT graduate, aspiring IT support professional, and administrative support specialist." />
+  <title>Alexis Louie De Leon — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+ 
+ <style>
+    :root{
+    --paper:#f1f0ec;
+    --ink:#101010;
+    --muted:#686761;
+    --line:#c9c7c0;
+    --dark:#111;
+    --white:#fff;
+    --max:1440px
+  }
+
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 9vw));margin:auto}
+    .topbar{height:34px;background:#101010;color:#f8f8f5;display:flex;align-items:center;justify-content:space-between;padding:0 4.5vw;font:10px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase}.topbar span:last-child{color:#aaa}
+    header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:17px;font-weight:800;letter-spacing:-.06em}.brand span{font-weight:400}.nav{display:flex;gap:34px;align-items:center;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}.nav a{transition:opacity .2s}.nav a:hover{opacity:.5}.nav .contact-link{border:1px solid var(--ink);padding:12px 17px}
+    .hero{min-height:660px;display:grid;grid-template-columns:1fr 1fr;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}.hero-copy{padding:65px 0 80px;position:relative;z-index:2}.eyebrow,.section-kicker{font:11px 'DM Mono',monospace;letter-spacing:.2em;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:12px}.eyebrow:before{content:'';width:34px;height:1px;background:currentColor}.hero h1{font-size:clamp(62px,9.5vw,148px);line-height:.83;letter-spacing:-.105em;margin:35px 0 30px;font-weight:800}.hero h1 span{display:block}.hero h1 .outline{-webkit-text-stroke:1.5px var(--ink);color:transparent}.hero-desc{max-width:420px;color:#55544f;font-size:14px;line-height:1.9}.hero-actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border:1px solid var(--ink);font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;transition:.2s}.btn.dark{background:var(--ink);color:white}.btn:hover{background:#777;color:white;border-color:#777}.hero-visual{height:100%;min-height:600px;position:relative;display:flex;align-items:end;justify-content:center}.hero-visual:before{content:'ALEXIS';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:clamp(90px,16vw,240px);font-weight:800;letter-spacing:-.11em;color:#deddd7;z-index:0}
+    .hero-visual img{
+      position:relative;
+      z-index:1;
+      height:min(620px,88%);
+      max-width:90%;
+      object-fit:contain;
+      object-position:bottom;
+      mix-blend-mode:multiply
+    }
+    .vertical-note{position:absolute;right:0;top:45%;writing-mode:vertical-rl;font:10px 'DM Mono',monospace;letter-spacing:.18em;color:var(--muted)}
+    .ticker{background:var(--dark);color:white;overflow:hidden;white-space:nowrap;padding:18px 0;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.ticker-track{display:inline-block;animation:move 28s linear infinite}.ticker b{padding:0 34px;color:#999}@keyframes move{to{transform:translateX(-50%)}}
+    section{padding:105px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:55px}.section-kicker{color:var(--muted)}.section-title{font-size:clamp(38px,6vw,78px);letter-spacing:-.08em;line-height:.95;margin:16px 0 0}.section-number{font:12px 'DM Mono',monospace;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw;align-items:start}
+    .about-photo{
+      position:relative;
+      background:#deddd7;
+      aspect-ratio:4/5;
+      max-width:360px;
+      overflow:hidden
+    }
+    .about-photo img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+    .photo-label{position:absolute;bottom:15px;left:15px;background:var(--ink);color:white;padding:9px 12px;font:9px 'DM Mono',monospace;letter-spacing:.1em}.about-copy .lead{font-size:clamp(22px,3vw,38px);line-height:1.35;letter-spacing:-.045em;margin:0 0 24px}.about-copy p:not(.lead){font-size:14px;line-height:1.9;color:#5c5b55;max-width:650px}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:36px;border-top:1px solid var(--line)}.fact{padding:17px 0;border-bottom:1px solid var(--line)}.fact small{display:block;font:9px 'DM Mono',monospace;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-bottom:8px}.fact strong{font-size:13px}
+    .skills-section{background:#111;color:#f4f3ef}.skills-section .section-kicker,.skills-section .section-number{color:#aaa}.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #454545;border-left:1px solid #454545}.skill{min-height:190px;padding:24px;border-right:1px solid #454545;border-bottom:1px solid #454545}.skill .n{font:10px 'DM Mono',monospace;color:#888}.skill h3{font-size:18px;letter-spacing:-.04em;margin:35px 0 12px}.skill p{font-size:12px;line-height:1.8;color:#aaa;margin:0}
+    .experience-list{border-top:1px solid var(--ink)}.experience-item{display:grid;grid-template-columns:220px 1fr;gap:5vw;padding:32px 0;border-bottom:1px solid var(--line)}.date{font:10px 'DM Mono',monospace;color:var(--muted);line-height:1.8}.role h3{font-size:22px;letter-spacing:-.05em;margin:0 0 7px}.role .company{font-size:12px;color:var(--muted);margin-bottom:18px}.role ul{padding-left:18px;margin:0;color:#55544f;font-size:13px;line-height:2}.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:8vw}.edu-card{border-top:1px solid var(--ink);padding-top:22px}.edu-card h3{font-size:22px;letter-spacing:-.04em;margin:0 0 8px}.edu-card p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}.cert-list{margin-top:25px}.cert{padding:16px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.6}.cert span{display:block;font:10px 'DM Mono',monospace;color:var(--muted);margin-top:5px}
+    .contact{background:#deddd7}.contact-grid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}.contact h2{font-size:clamp(50px,9vw,120px);letter-spacing:-.1em;line-height:.86;margin:20px 0 0}.contact p{font-size:13px;color:#5b5a54;max-width:430px;line-height:1.8}.contact-mark{font:11px 'DM Mono',monospace;letter-spacing:.15em;text-transform:uppercase;border-bottom:1px solid;padding-bottom:10px;white-space:nowrap}
+    footer{background:#111;color:#f4f3ef;padding:24px 0;font:10px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase}.footer-inner{display:flex;justify-content:space-between;gap:20px;color:#aaa}.footer-inner strong{color:white;font-family:Manrope,sans-serif;letter-spacing:-.03em}
+    @media(max-width:800px){.wrap{width:calc(100% - 40px)}header{height:70px}.nav{gap:15px}.nav a:not(.contact-link){display:none}.hero{grid-template-columns:1fr;min-height:unset}.hero-copy{padding:75px 0 15px}.hero-visual{min-height:430px}.hero-visual img{height:430px}.hero-visual:before{font-size:28vw}.vertical-note{right:5px}.about-grid{grid-template-columns:1fr;gap:35px}
+  .about-photo{
+    max-width:290px
+  }
+  .skills-grid{
+    grid-template-columns:repeat(2,1fr)
+  }
+  section{
+    padding:75px 0
+  }
+  .experience-item{
+    grid-template-columns:1fr;
+    gap:12px
+  }
+  .education-grid{
+    grid-template-columns:1fr;
+    gap:45px
+  }
+  .contact-grid{grid-template-columns:1fr}.contact-mark{justify-self:start}}
+    @media(max-width:460px){.topbar{font-size:8px}.brand{font-size:14px}.hero h1{font-size:19vw}.hero-visual{min-height:360px}.hero-visual img{height:360px}.section-head{margin-bottom:35px}.skills-grid{grid-template-columns:1fr 1fr}.skill{padding:16px;min-height:170px}.skill h3{font-size:15px;margin-top:28px}.facts{grid-template-columns:1fr}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker-track{animation:none}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span>Independent portfolio · 2026</span><span>Based in Batangas, Philippines</span></div>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#home">ALEXIS <span>LOUIE DE LEON</span></a>
+      <nav class="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Background</a><a class="contact-link" href="#contact">Let's talk ↗</a></nav>
+    </header>
+    <main>
+      <section class="hero" id="home" style="padding-top:0;padding-bottom:0">
+        <div class="hero-copy"><div class="eyebrow">IT graduate · Aspiring IT professional</div><h1><span>HELLO,</span><span class="outline">I'M ALEXIS.</span></h1><p class="hero-desc">A motivated Information Technology graduate with experience in administrative support, data management, and day-to-day technology assistance. I enjoy solving problems, learning new tools, and making work run more smoothly.</p><div class="hero-actions"><a class="btn dark" href="#about">Discover more ↘</a><a class="btn" href="#experience">View experience</a></div></div>
+        <div class="hero-visual"><img src="assets/alexis-fullbody.webp" alt="Alexis wearing a red polo shirt and jeans" /><div class="vertical-note">CURIOUS MIND · PRACTICAL THINKER · ALWAYS LEARNING</div></div>
+      </section>
+    </main>
+  </div>
+  <div class="ticker"><div class="ticker-track">INFORMATION TECHNOLOGY <b>✳</b> ADMINISTRATIVE SUPPORT <b>✳</b> IT SUPPORT <b>✳</b> DATA MANAGEMENT <b>✳</b> INFORMATION TECHNOLOGY <b>✳</b> ADMINISTRATIVE SUPPORT <b>✳</b> IT SUPPORT <b>✳</b> DATA MANAGEMENT <b>✳</b></div></div>
+  <div class="wrap">
+    <section id="about"><div class="section-head"><div><div class="section-kicker">01 / A little introduction</div><h2 class="section-title">ABOUT ME<span style="color:#999">.</span></h2></div><div class="section-number">WHO I AM</div></div>
+      <div class="about-grid"><div class="about-photo"><img src="assets/alexis-portrait.webp" alt="Portrait of Alexis Louie De Leon"/><div class="photo-label">ALEXIS LOUIE DE LEON</div></div><div class="about-copy"><p class="lead">I bring together a foundation in technology and a practical approach to getting things done.</p><p>I am an Information Technology graduate with experience in hospital administration and virtual assistance-related tasks. My background includes data encoding, documentation, basic technical support, records management, and working with information systems. I am eager to grow in an entry-level IT support or service desk role where I can apply my technical, communication, and problem-solving skills.</p><p>I value being organized, dependable, and open to learning. Whether supporting users, handling records, or exploring new technology, I aim to deliver accurate and thoughtful work.</p><div class="facts"><div class="fact"><small>Education</small><strong>BS in Information Technology</strong></div><div class="fact"><small>Location</small><strong>Batangas, Philippines</strong></div><div class="fact"><small>Career interest</small><strong>IT Support · Service Desk</strong></div><div class="fact"><small>Approach</small><strong>Adaptable & detail-oriented</strong></div></div></div></div>
+    </section>
+    <section class="skills-section" id="skills"><div class="section-head"><div><div class="section-kicker">02 / What I bring</div><h2 class="section-title">SKILLS & TOOLS<span style="color:#777">.</span></h2></div><div class="section-number">MY TOOLKIT</div></div><div class="skills-grid">
+      <article class="skill"><div class="n">01 — PRODUCTIVITY</div><h3>Office Tools</h3><p>Microsoft Word, Excel, PowerPoint, and Outlook; documentation and productivity tasks.</p></article>
+      <article class="skill"><div class="n">02 — TECHNICAL</div><h3>IT Support</h3><p>Basic computer troubleshooting, system support, and technical assistance.</p></article>
+      <article class="skill"><div class="n">03 — OPERATIONS</div><h3>Data & Records</h3><p>Data entry, encoding, documentation, record keeping, and file organization.</p></article>
+      <article class="skill"><div class="n">04 — CLOUD</div><h3>AWS Foundations</h3><p>AWS Cloud Foundations and Cloud Architecture training.</p></article>
+      <article class="skill"><div class="n">05 — SYSTEMS</div><h3>Business Software</h3><p>Exposure to Xero, QuickBooks, and Field Service Management software.</p></article>
+      <article class="skill"><div class="n">06 — ADMIN</div><h3>Office Administration</h3><p>Scheduling support, coordination, procurement documentation, and organization.</p></article>
+      <article class="skill"><div class="n">07 — COMMUNICATION</div><h3>Team Support</h3><p>Coordinating with staff and providing reliable day-to-day assistance.</p></article>
+      <article class="skill"><div class="n">08 — LEARNING</div><h3>Continuous Growth</h3><p>Curious, adaptable, and actively building technical and professional skills.</p></article>
+    </div></section>
+    <section id="experience"><div class="section-head"><div><div class="section-kicker">03 / Where I've worked</div><h2 class="section-title">EXPERIENCE<span style="color:#999">.</span></h2></div><div class="section-number">PRACTICAL EXPERIENCE</div></div>
+      <div class="experience-list">
+        <article class="experience-item"><div class="date">APRIL 2026 — OCTOBER 2026<br>ASSISTANT ROLE</div><div class="role"><h3>Assistant Administrative Virtual Assistant</h3><div class="company">Crescenia Business Consultancy & Services</div><ul><li>Worked with Field Service Management software (JIMPRO).</li><li>Used cloud-based accounting and bookkeeping software, including Xero.</li><li>Handled accounting and financial management tasks using QuickBooks.</li><li>Assisted with procurement, supplier sourcing, purchase requests, and contract management.</li><li>Supported accounts payable, accounts receivable, debt collection, and bank statement reconciliation.</li></ul></div></article>
+        <article class="experience-item"><div class="date">FEBRUARY 2025 — MAY 2025<br>INTERNSHIP</div><div class="role"><h3>Assistant Administrative Intern</h3><div class="company">Metro Lemery Medical Center</div><ul><li>Assisted with data encoding and documentation.</li><li>Provided basic system and IT support.</li><li>Used the Hospital Information Management System (HIMS).</li><li>Coordinated with staff on daily administrative tasks.</li><li>Maintained accurate records and files.</li></ul></div></article>
+      </div>
+    </section>
+    <section id="education"><div class="section-head"><div><div class="section-kicker">04 / Learning & development</div><h2 class="section-title">BACKGROUND<span style="color:#999">.</span></h2></div><div class="section-number">EDUCATION & ACHIEVEMENTS</div></div>
+      <div class="education-grid"><div class="edu-card"><div class="section-kicker">Education</div><h3>Batangas State University – TNEU</h3><p>College · 2025</p><div class="cert-list"><div class="cert">Dean's Lister — First Semester<span>Academic Year 2023–2024</span></div></div></div><div class="edu-card"><div class="section-kicker">Certificates of completion</div><div class="cert-list"><div class="cert">AWS Academy Graduate — Cloud Architecting<span>Amazon Web Services Training and Certification · April 2025</span></div><div class="cert">AWS Academy Graduate — Cloud Foundations<span>Amazon Web Services Training and Certification · March 2025</span></div></div></div></div>
+    </section>
+  </div>
+  <section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="section-kicker">05 / Get in touch</div><h2>LET'S<br>CONNECT<span style="color:#999">.</span></h2><p>I'm open to entry-level opportunities in IT support, service desk, and technology-focused administrative roles. If you think I could be a good fit for your team, I'd be glad to connect.</p></div><a class="contact-mark" href="mailto:?subject=Opportunity%20for%20Alexis%20Louie%20De%20Leon">Start a conversation ↗</a></div></section>
+  <footer><div class="wrap footer-inner"><strong>ALEXIS LOUIE DE LEON</strong><span>PORTFOLIO · 2026</span><span>BUILT WITH CURIOSITY.</span></div></footer>
+  <script>
+    // Close the mobile navigation naturally after choosing a section; all navigation uses in-page anchors.
+    document.querySelectorAll('a[href^="#"]').forEach(link => link.addEventListener('click', () => {}));
+  </script>
+</body>
+</html>
