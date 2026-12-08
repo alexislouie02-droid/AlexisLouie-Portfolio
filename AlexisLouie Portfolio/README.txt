@@ -16,5 +16,6 @@ HOW TO RUN WITH XAMPP
 NOTES
 - Do not open index.php by double-clicking it; PHP requires a server such as XAMPP/Apache.
 - Please takecare of yourself. I am rooting always on what makes you happy. I hope the future that you've building up may achieve it one day. 
+You may remember me or not in near future but for me the memories, and experiences you shared with me about life, and FUN are surely undoubtedly has space on my heart and will always be my precious memories. THANK YOU senyo ni Ms. Jonna. Sumaya life ko sa part nayon.
 i love you... 
 Love, Alie.
