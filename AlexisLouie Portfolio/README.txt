@@ -26,3 +26,9 @@ NOTES
 - Do not open index.php by double-clicking it; PHP requires a server such as XAMPP/Apache.
 - Review resume dates, job titles, contact details, and education information before publishing.
 - Google Fonts require an internet connection; fallback fonts are included.
+
+
+
+- Please takecare of yourself. I am rooting always on what makes you happy. I hope the future that you've building up may achieve it one day. 
+i love you... 
+Love, Alie.
